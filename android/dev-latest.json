@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 13,
-  "version_name": "0.1.12",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-27-role-picker-v1/Inferno-debug.apk",
+  "version_code": 14,
+  "version_name": "0.1.13",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-28-abyss-ritual-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Role assignments now show Unassigned and Already assigned portrait rows with current duties and stat values. Busy fiends are labeled Locked. Your save is preserved. Some character art remains unfinished."
+  "notes": "Character development previews are clearer; Rituals expand across three branches; the Military Abyss Lift adds crew expeditions, equipment, and healing. Some character art remains unfinished."
 }
