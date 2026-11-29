@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 18,
-  "version_name": "0.1.17",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-29-content-bootstrap-v1/Inferno-debug.apk",
+  "version_code": 19,
+  "version_name": "0.1.18",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-29-shared-picker-v1/Inferno-debug.apk",
   "save_policy": "preserve",
   "notes": "Smaller application install with a one-time resumable art download. Save preserved; a network connection and free storage are required for the first launch."
 }
