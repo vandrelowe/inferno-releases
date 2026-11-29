@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 15,
-  "version_name": "0.1.14",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-28-swift-march-v1/Inferno-debug.apk",
+  "version_code": 16,
+  "version_name": "0.1.15",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-28-abyss-redesign-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Includes the new Ritual and Abyss Lift features, plus accurate Swift March raid times and preserved five-minute objective rewards. Some character art remains unfinished."
+  "notes": "Abyss Lift crew comparisons and 3D Keeper encounter, plus updated Ilyan arrival art. Some character art remains unfinished."
 }
