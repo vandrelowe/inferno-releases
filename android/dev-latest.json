@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 23,
-  "version_name": "0.1.22",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-30-charnel-v1/Inferno-debug.apk",
+  "version_code": 24,
+  "version_name": "0.1.23",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-30-usability-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Charnel district update: separate Stone, Furnace and Blades entrances, paired Grit and Toughness resistance for newly started physical torments, and the Lunch Counter site in Military. The complete signed art library synchronizes before play, reusing verified unchanged packs and transferring only missing or changed chunks. Save preserved; Android installation confirmation is still required."
+  "notes": "Citadel usability update: faster district switching, bound larvae kneeling in prayer at the Ritual Sanctum, and clearer Prison reserve targets and manager orders. The complete signed art library synchronizes before play, reusing verified unchanged packs and transferring only missing or changed chunks. Save preserved; Android installation confirmation is still required."
 }
