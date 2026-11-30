@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 22,
-  "version_name": "0.1.21",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-30-desktop-menu-v1/Inferno-debug.apk",
+  "version_code": 23,
+  "version_name": "0.1.22",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-30-charnel-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Desktop menu layout update. After installation, Inferno synchronizes the complete signed art library before play, reusing verified unchanged packs and transferring only missing or changed chunks. Save preserved; Android installation confirmation is still required."
+  "notes": "Charnel district update: separate Stone, Furnace and Blades entrances, paired Grit and Toughness resistance for newly started physical torments, and the Lunch Counter site in Military. The complete signed art library synchronizes before play, reusing verified unchanged packs and transferring only missing or changed chunks. Save preserved; Android installation confirmation is still required."
 }
