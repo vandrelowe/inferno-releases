@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 28,
-  "version_name": "0.1.27",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-30-raid-presets-v1/Inferno-debug.apk",
+  "version_code": 29,
+  "version_name": "0.1.28",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-30-daily-reward-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Raid Muster can save three formations with leader order and restore an available squad after dispatch. Save and Load show previews and never start a raid. Busy or lost fiends block loading without changing the staged squad. Existing saves are preserved. The signed art library reuses unchanged packs and transfers only missing or changed chunks; Android installation confirmation is still required."
+  "notes": "Completed daily Throne hearings now retain the exact numeric reward and resource icon alongside the saved ruling. This repairs a playtest clarity issue without changing rewards, timers, or saved decisions. Existing saves are preserved. The signed art library reuses unchanged packs and transfers only missing or changed chunks; Android installation confirmation is still required."
 }
