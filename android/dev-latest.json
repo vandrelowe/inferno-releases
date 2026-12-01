@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 35,
-  "version_name": "0.1.34",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-01-nyx-story-v1/Inferno-debug.apk",
+  "version_code": 36,
+  "version_name": "0.1.35",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-01-court-audience-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Inferno development build 0.1.34\n\n- Nyx remains in the Throne after First Orders, with her portrait, ledger, and a dedicated story view.\n- Three short chapters reveal the missing seventeenth soul. The later chapters open after The Second Seal and The Overseer's Accounting. Chapter progress saves; replay grants no reward or duplicate completion.\n- A complete 0.1.33 art cache reuses all 71 packs and needs zero new asset bytes. A fresh install still downloads about 593 MB of verified content. Android installation confirmation is still required for app-code updates."
+  "notes": "Inferno 0.1.35 brings petitions into a court audience. Nyx presents one case at a time beside the throne. Story hearings use a short case card, two clear ruling choices, and an optional docket; daily hearings use three compact case seals. Phone and desktop layouts keep the case and both rewards visible. This update changes presentation only: existing petition rewards, decisions, and saves remain intact. A complete verified content cache needs no new art download."
 }
