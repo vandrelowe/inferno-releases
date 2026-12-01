@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 25,
-  "version_name": "0.1.24",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-30-prison-reserve-v1/Inferno-debug.apk",
+  "version_code": 26,
+  "version_name": "0.1.25",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-11-30-prison-command-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Prison reserve fix: an uncommitted slider choice survives routine screen refreshes and canceled previews until Apply. The screen shows saved and proposed targets together. Existing saves are preserved. The signed art library reuses unchanged packs and transfers only missing or changed chunks; Android installation confirmation is still required."
+  "notes": "Prison commands: Hold 6 more acts immediately; Hold 6 fewer confirms only when prisoners would be released. Prisoner count, guard order and standing orders are visible together. Existing saves are preserved. The signed art library reuses unchanged packs and transfers only missing or changed chunks; Android installation confirmation is still required."
 }
