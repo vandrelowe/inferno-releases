@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 36,
-  "version_name": "0.1.35",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-01-court-audience-v1/Inferno-debug.apk",
+  "version_code": 37,
+  "version_name": "0.1.36",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-02-citadel-assault-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Inferno 0.1.35 brings petitions into a court audience. Nyx presents one case at a time beside the throne. Story hearings use a short case card, two clear ruling choices, and an optional docket; daily hearings use three compact case seals. Phone and desktop layouts keep the case and both rewards visible. This update changes presentation only: existing petition rewards, decisions, and saves remain intact. A complete verified content cache needs no new art download."
+  "notes": "Inferno 0.1.36 adds the Citadel Assault defense in Military → Citadel Defense.\n\nBuild six ballista positions along two winding approaches, train shield troops in Gate Muster using ordinary larvae, then command the gate defense through three escalating waves. Ballista upgrades, troop placement, and commander choice shape each run. Assaults recur while the game is open; the game does not resolve offline raids against your base.\n\nYour existing save data is preserved. This is a development pilot: unit models and balance values remain provisional. Content is reused from the existing signed art release; the complete Android install is about 32 MB, and returning installations download about 18 MB of changed content."
 }
