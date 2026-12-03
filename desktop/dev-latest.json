@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "channel": "desktop_dev",
+  "version_code": 37,
+  "version_name": "0.1.36",
+  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-02-citadel-assault-v1/Inferno.pck",
+  "pck_size": 1368820,
+  "pck_sha256": "88752d0b37cb8a80aeeb1d98e50f6e1d48f2bac4009771b908d16671aa6c1091"
+}
