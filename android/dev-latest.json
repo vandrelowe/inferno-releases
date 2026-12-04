@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 38,
-  "version_name": "0.1.37",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-03-abyss-v1/Inferno-debug.apk",
+  "version_code": 39,
+  "version_name": "0.1.38",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-04-crypt-save-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Inferno Android development build 0.1.37\n\nAbyss Dive now sends a chosen crew of up to three fiends through automatically resolved rooms and fights. A boss appears every fifth floor. Pause or resume the dive, inspect equipment and wounds, and preview the finds you will bank before returning to the surface.\n\nExisting local saves are preserved. The update prompt also offers a fresh start with an on-device backup of the old save. Android asks you to approve installation of the downloaded APK.\n\nA complete 0.1.36 art cache needs about 120 MB of new verified content. A new installation downloads about 682 MB of art. Physical Android installation has not yet been tested on a device."
+  "notes": "Inferno Android development build 0.1.38\n\nCrypt Dive now saves and resumes active runs beyond floor 3. This fixes the validator failure encountered on floor 4. Crew selection can be toggled, equipment has a separate target, and Back to District returns to the main view.\n\nExisting local saves are preserved. The update prompt offers a fresh start with an on-device backup of the old save. Android asks you to approve installation of the downloaded APK.\n\nA complete 0.1.37 art cache needs about 36 MB of new verified content. A new installation downloads about 682 MB of art. Physical Android installation has not yet been tested on a device."
 }
