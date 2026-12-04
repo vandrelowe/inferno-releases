@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "desktop_dev",
-  "version_code": 38,
-  "version_name": "0.1.37",
-  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-03-abyss-v1/Inferno.pck",
-  "pck_size": 1455332,
-  "pck_sha256": "de2a0419d239708511d96bfdb8dd99bf7859b312859036cd6810ffc5eca2fd63"
+  "version_code": 39,
+  "version_name": "0.1.38",
+  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-04-crypt-save-v1/Inferno.pck",
+  "pck_size": 1461668,
+  "pck_sha256": "af657659b1cb9254ae6d7b7894853e59ca19bae06039c8610b6b74cdb9ace070"
 }
