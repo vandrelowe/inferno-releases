@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 37,
-  "version_name": "0.1.36",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-02-citadel-assault-v1/Inferno-debug.apk",
+  "version_code": 38,
+  "version_name": "0.1.37",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-03-abyss-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Inferno 0.1.36 adds the Citadel Assault defense in Military → Citadel Defense.\n\nBuild six ballista positions along two winding approaches, train shield troops in Gate Muster using ordinary larvae, then command the gate defense through three escalating waves. Ballista upgrades, troop placement, and commander choice shape each run. Assaults recur while the game is open; the game does not resolve offline raids against your base.\n\nYour existing save data is preserved. This is a development pilot: unit models and balance values remain provisional. Content is reused from the existing signed art release; the complete Android install is about 32 MB, and returning installations download about 18 MB of changed content."
+  "notes": "Inferno Android development build 0.1.37\n\nAbyss Dive now sends a chosen crew of up to three fiends through automatically resolved rooms and fights. A boss appears every fifth floor. Pause or resume the dive, inspect equipment and wounds, and preview the finds you will bank before returning to the surface.\n\nExisting local saves are preserved. The update prompt also offers a fresh start with an on-device backup of the old save. Android asks you to approve installation of the downloaded APK.\n\nA complete 0.1.36 art cache needs about 120 MB of new verified content. A new installation downloads about 682 MB of art. Physical Android installation has not yet been tested on a device."
 }
