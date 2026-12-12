@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 39,
-  "version_name": "0.1.38",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-04-crypt-save-v1/Inferno-debug.apk",
+  "version_code": 41,
+  "version_name": "0.1.39",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-12-navigation-rails-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Inferno Android development build 0.1.38\n\nCrypt Dive now saves and resumes active runs beyond floor 3. This fixes the validator failure encountered on floor 4. Crew selection can be toggled, equipment has a separate target, and Back to District returns to the main view.\n\nExisting local saves are preserved. The update prompt offers a fresh start with an on-device backup of the old save. Android asks you to approve installation of the downloaded APK.\n\nA complete 0.1.37 art cache needs about 36 MB of new verified content. A new installation downloads about 682 MB of art. Physical Android installation has not yet been tested on a device."
+  "notes": "Three consistent right-side navigation rails: districts, buildings, then activities. Military Defense and Crypt retain navigation during encounters so you can leave their views. Phone layouts keep content and actions clear of the rails; active encounters and saved progress are preserved when navigating.\n\nAndroid development 0.1.39 (code 41), package org.inferno.skintrade.dev. Install over the existing development app; do not uninstall or choose Fresh Start to keep your save. The APK is 32.7 MB. A complete previous content cache needs about 82.2 MB of changed content; a fresh cache needs about 613.8 MB. Existing verified packs are reused.\n\nThis is a navigation and layout update, not new tower-defense mechanics. Known artwork defects remain on the backlog. Phone-size automated touch and layout checks are included; installation and play on a physical Android phone remain unverified.\r\n\nValidation: all 137 source and 137 packed tests passed, plus the 200-seed balance check, independent phone/desktop layout review, slim bootstrap, signed content, APK signature, and stable Desktop shortcut checks."
 }
