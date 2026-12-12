@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "desktop_dev",
-  "version_code": 39,
-  "version_name": "0.1.38",
-  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-04-crypt-save-v1/Inferno.pck",
-  "pck_size": 1461668,
-  "pck_sha256": "af657659b1cb9254ae6d7b7894853e59ca19bae06039c8610b6b74cdb9ace070"
+  "version_code": 41,
+  "version_name": "0.1.39",
+  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-12-navigation-rails-v1/Inferno.pck",
+  "pck_size": 1830124,
+  "pck_sha256": "b938e4a1cf8a621efc4f8d37e2dcebd9e2d3142ab44470a5084c07e513244132"
 }
