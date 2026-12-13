@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "desktop_dev",
-  "version_code": 42,
-  "version_name": "0.1.40",
-  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-12-raid-squads-v1/Inferno.pck",
-  "pck_size": 1836352,
-  "pck_sha256": "21e80cdbf4832eb180ed64dd9d2c6fb9f0230acbbf6b1523de9833682d42a4d7"
+  "version_code": 43,
+  "version_name": "0.1.41",
+  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-13-phone-continuity-v1/Inferno.pck",
+  "pck_size": 1857772,
+  "pck_sha256": "f264e0caf6f0878b9510b70edae02349c7555171d4eba6170385e099759dbbeb"
 }
