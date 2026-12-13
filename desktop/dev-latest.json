@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "desktop_dev",
-  "version_code": 43,
-  "version_name": "0.1.41",
-  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-13-phone-continuity-v1/Inferno.pck",
-  "pck_size": 1857772,
-  "pck_sha256": "f264e0caf6f0878b9510b70edae02349c7555171d4eba6170385e099759dbbeb"
+  "version_code": 44,
+  "version_name": "0.1.42",
+  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-13-full-height-v1/Inferno.pck",
+  "pck_size": 1866840,
+  "pck_sha256": "4b9ee2f4b14d998f472be5cf7ed45a3e352a4982ecd30701a04d1d0f4a27c9ce"
 }
