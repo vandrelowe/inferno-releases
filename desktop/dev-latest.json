@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "desktop_dev",
-  "version_code": 41,
-  "version_name": "0.1.39",
-  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-12-navigation-rails-v1/Inferno.pck",
-  "pck_size": 1830124,
-  "pck_sha256": "b938e4a1cf8a621efc4f8d37e2dcebd9e2d3142ab44470a5084c07e513244132"
+  "version_code": 42,
+  "version_name": "0.1.40",
+  "pck_url": "https://github.com/vandrelowe/inferno-releases/releases/download/desktop-dev-2026-12-12-raid-squads-v1/Inferno.pck",
+  "pck_size": 1836352,
+  "pck_sha256": "21e80cdbf4832eb180ed64dd9d2c6fb9f0230acbbf6b1523de9833682d42a4d7"
 }
