@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "org.inferno.skintrade.dev",
-  "version_code": 43,
-  "version_name": "0.1.41",
-  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-13-phone-continuity-v1/Inferno-debug.apk",
+  "version_code": 44,
+  "version_name": "0.1.42",
+  "apk_url": "https://github.com/vandrelowe/inferno-releases/releases/download/android-dev-2026-12-13-full-height-v1/Inferno-debug.apk",
   "save_policy": "preserve",
-  "notes": "Inferno Android development 0.1.41\n\n- Phone navigation rails overlay the upper-right area; wider work panels keep controls clear below them.\n- Citadel Defense's action deck and Save/Load/Erase footer no longer overlap. Battlefield framing uses the actual available viewport.\n- Throne Roles retains saved squad portraits while a raid is away and shows the selected persistent squad.\n- Roster Available sorting separates free, assigned, and committed characters. Role portraits fill their frames.\n- Tap a character portrait for full-screen body or face inspection.\n- Vesper's existing personal chapter uses portrait dialogue, explicit next actions, and a clear Chapter 1 Complete state.\n- Revealed Vara and Ilyan show their remembered names while retaining saved identity and original generated name.\n\nSave-preserving update. No new currencies, rewards, story chapters, or artwork. Existing verified artwork is reused. Physical-phone verification remains pending; desktop runtime and phone-sized layouts are checked before release."
+  "notes": "Restores full-height phone rails and work panels while preserving portrait-and-bottom-panel screens. Fixes controls hidden or blocked by rail space. Existing saves and downloaded art are preserved."
 }
